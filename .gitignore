@@ -1,0 +1,34 @@
+# ── RustFlux .gitignore ────────────────────────────────────────────────────
+# Secrets — NEVER commit these
+.env
+.env.*
+!.env.example
+*.nvapi
+.secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Compiled Rust artifacts / binaries — NOT published (responsible sharing:
+# the paper shares high-level architecture + source, not working malware
+# binaries). Rebuild locally with `cargo build --release` if needed.
+**/target/
+*.exe
+*.pdb
+*.rlib
+*.rmeta
+*.d
+*.timestamp
+CACHEDIR.TAG
+lib___test.rlib
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

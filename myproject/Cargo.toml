@@ -1,0 +1,13 @@
+[package]
+name = "myproject"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+winapi = { version = "0.3.9", features = ["winuser","setupapi","dbghelp","wlanapi","winnls","wincon","fileapi","sysinfoapi", "fibersapi","debugapi","winerror", "wininet" , "winhttp" ,"synchapi","securitybaseapi","wincrypt","psapi", "tlhelp32", "heapapi","shellapi", "memoryapi", "processthreadsapi", "errhandlingapi", "winbase", "handleapi", "synchapi"] }
+
+
+[profile.release]
+opt-level = 0   # No optimizations (keep ALL injected junk code)
+lto = false     # No Link Time Optimization (keep separate functions)
+strip = true    # Strip symbols to hide names
